@@ -5,4 +5,5 @@ Chương trình nhận hạng thẻ A hoặc B và tổng tiền hóa đơn (đ�
 - main() -> nhap_tong_tien()
 - main() -> tinh_tien_sau_giam(hang, tong_tien)
 ## Cách chạy
-Chạy: python the_thanh_vien.py. Nhập A hoặc B và tổng tiền nguyên không âm. Ví dụ: A, 120000 -> 90000; B, 120000 -> 108000; A, 0 -> 0.
+Kết quả được làm tròn xuống đến đồng nguyên.
+Hiện có hàm tính tiền trong the_thanh_vien.py; các hàm chọn thẻ, nhập tiền và chương trình chính chờ thành viên còn lại.
