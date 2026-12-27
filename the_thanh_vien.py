@@ -16,3 +16,25 @@ def chon_hang_the():
         if hang in ("A", "B"):
             return hang
         print("Vui long chon A hoac B.")
+
+
+def nhap_tong_tien():
+    while True:
+        try:
+            tong_tien = int(input("Nhap tong tien hoa don (dong): "))
+            if tong_tien >= 0:
+                return tong_tien
+        except ValueError:
+            pass
+        print("Vui long nhap so nguyen khong am.")
+
+
+def main():
+    hang = chon_hang_the()
+    tong_tien = nhap_tong_tien()
+    tien_sau_giam = tinh_tien_sau_giam(hang, tong_tien)
+    print("So tien sau giam:", tien_sau_giam, "dong")
+
+
+if __name__ == "__main__":
+    main()
